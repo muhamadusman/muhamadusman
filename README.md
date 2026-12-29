@@ -37,7 +37,7 @@ I have a PhD in machine learning and computer vision, and more than six years of
 
 **Machine learning:** PyTorch, TensorFlow, Keras, MONAI, nnU-Net, scikit-learn and OpenCV
 
-**Medical imaging:** DICOM, NIfTI, ITK-SNAP and 3D Slicer
+**Medical imaging:** FSL, FreeSurfer, ITK-SNAP, 3D Slicer, DICOM and NIfTI
 
 **Data:** NumPy, SciPy, Pandas, Matplotlib, Seaborn and Plotly
 
