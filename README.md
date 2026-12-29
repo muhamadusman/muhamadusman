@@ -24,6 +24,7 @@ I have a PhD in machine learning and computer vision, and more than six years of
 **Research**
 
 - **Detection, segmentation and classification:** finding, outlining and classifying disease and other structures in medical images
+- **Radiotherapy treatment planning:** segmenting tumors and organs at risk, predicting the 3D radiation dose, and exporting results that planning systems can read (RTSTRUCT)
 - **Image registration:** aligning images from different scans, modalities or stains so they can be compared and combined
 - **Super-resolution:** recovering finer detail from low-resolution images
 - **Synthetic data generation:** creating medical images with GANs and diffusion models, and checking their usefulness and privacy
