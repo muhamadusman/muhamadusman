@@ -76,8 +76,8 @@ I have a PhD in machine learning and computer vision, and more than six years of
 **Master's theses**
 
 - Ludvig Gustavsson Roth and Camilla Rimér Högberg: [Machine Learning for Automatic Annotation and Recognition of Demographic Characteristics in Facial Images](https://liu.diva-portal.org/smash/record.jsf?pid=diva2:1866611), 2024
-- Henrik Träff: [Comparative Analysis of Transformer and CNN Based Models for 2D Brain Tumor Segmentation](https://liu.diva-portal.org/smash/record.jsf?pid=diva2:1768206), 2023
 - Erik Wårdemark and Olle Unell: [Automatic usability assessment of CR images using deep learning](https://liu.diva-portal.org/smash/record.jsf?pid=diva2:1866208), 2024
 - Julia Ohlsson Orell: [Evaluation of Cross-vendor Retinal Layer Optical Coherence Tomography Segmentation](https://liu.diva-portal.org/smash/record.jsf?pid=diva2:1882697), 2024
-- Spatial feature importance in separating symptomatic and asymptomatic carotid atherosclerosis
+- Henrik Träff: [Comparative Analysis of Transformer and CNN Based Models for 2D Brain Tumor Segmentation](https://liu.diva-portal.org/smash/record.jsf?pid=diva2:1768206), 2023
 - Leon Ericsson and Adam Hjalmarsson: [Generalized super-resolution of 4D Flow MRI: extending capabilities using ensemble learning](https://liu.diva-portal.org/smash/record.jsf?pid=diva2:1764905), 2023
+- Spatial feature importance in separating symptomatic and asymptomatic carotid atherosclerosis
