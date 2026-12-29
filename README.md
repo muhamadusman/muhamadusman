@@ -8,21 +8,26 @@
 
 </div>
 
-I develop machine learning and deep learning methods for medical imaging, across 2D, 3D, 4D and multimodal data. My experience ranges from radiology and neuroimaging to digital pathology and ophthalmology. Much of my work asks how synthetic images can support medical research when real patient data is scarce or private, and how to check that they are safe and useful. At CUBRIC, I also work on processing and analysing diffusion MRI of the brain.
+I develop machine learning and deep learning methods for medical imaging, across 2D, 3D, 4D and multimodal data. My experience ranges from radiology and neuroimaging to digital pathology and ophthalmology. I work on detection, segmentation, classification, super-resolution and synthetic data generation, and I take projects from the research idea to tested software. At CUBRIC, I also work on processing and analysing diffusion MRI of the brain.
 
 ## Expertise
 
-- **Machine learning and deep learning:** designing, training and evaluating models for medical image analysis
-- **2D, 3D and 4D imaging:** working with single images, whole volumes and image series from different types of scanners and microscopes
-- **Multimodal data:** combining different types of images with each other and with clinical data
-- **Synthetic medical images:** training GANs and diffusion models to create realistic images, and testing whether they can train other models
-- **Privacy of generative models:** measuring whether a model has memorized and copied its training images
-- **Segmentation:** outlining tumors and other structures with convolutional and transformer models, including output for radiotherapy planning
-- **Diagnosis and outcome prediction:** classifying disease, predicting severity and learning from small datasets
-- **Diffusion MRI:** building modular pipelines for preprocessing, microstructure modelling and tractography
-- **Reproducible research software:** turning research code into documented tools that others can run
+**Research**
 
-**Tools:** Python, PyTorch, TensorFlow, Keras, MONAI, Docker, DICOM and NIfTI
+- **Detection, segmentation and classification:** finding, outlining and classifying disease and other structures in medical images
+- **Super-resolution:** recovering finer detail from low-resolution images
+- **Synthetic data generation:** creating medical images with GANs and diffusion models, and checking their usefulness and privacy
+- **Multimodal learning:** combining different types of images with each other and with clinical data
+- **Outcome prediction:** estimating how severe a disease will become, including from small datasets
+- **Diffusion MRI:** preprocessing, microstructure modelling and tractography
+
+**Software and computing**
+
+- **Software development and testing:** turning research code into documented, tested tools that others can run
+- **Docker containers:** packaging software so it runs the same way on different computers
+- **High-performance computing (HPC):** running large training and processing jobs on clusters with Slurm
+
+**Tools:** Python, PyTorch, TensorFlow, Keras, MONAI, Docker, Slurm, DICOM and NIfTI
 
 ## Projects
 
