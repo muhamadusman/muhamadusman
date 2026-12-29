@@ -69,7 +69,11 @@ I have a PhD in machine learning and computer vision, and more than six years of
 
 ## Thesis supervision
 
-I have co-supervised one PhD candidate and supervised six Master's theses:
+**PhD (co-supervisor)**
+
+- [Johan Jönemo](https://ep.liu.se/publist/default.aspx?userid=johjo50&lang=sv): [Deep learning on large neuroimaging datasets](https://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-201448), Linköping University, 2024
+
+**Master's theses**
 
 - ML for Automatic Annotation and Recognition of Demographic Characteristics in Facial Images
 - Comparative Analysis of Transformer and CNN Based Models for 2D Brain Tumor Segmentation
