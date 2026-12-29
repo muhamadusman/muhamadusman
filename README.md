@@ -10,7 +10,7 @@
 
 I develop machine learning and deep learning methods for medical imaging, across 2D, 3D, 4D and multimodal data. My experience ranges from radiology and neuroimaging to digital pathology and ophthalmology. I work on detection, segmentation, classification, super-resolution and synthetic data generation, and I take projects from the research idea to tested software. At CUBRIC, I lead imaging biomarker development on the MIMOSA study, which uses diffusion and relaxation MRI to understand how glioblastoma, an aggressive brain tumor, progresses.
 
-I have a PhD in machine learning and computer vision, more than six years of experience in medical imaging, and over 25 peer-reviewed publications.
+I have a PhD in machine learning and computer vision, and more than six years of experience in medical imaging.
 
 ## Expertise
 
@@ -30,10 +30,18 @@ I have a PhD in machine learning and computer vision, more than six years of exp
 - **Docker containers:** packaging software so it runs the same way on different computers
 - **High-performance computing (HPC):** running large training and processing jobs on clusters with Slurm
 - **GPU acceleration:** speeding up image processing and model fitting with CUDA
+- **Cloud computing:** AWS, Google Cloud and Kubernetes
+- **Data analysis:** feature engineering, statistical analysis and visualization
 
-**Languages:** Python, C/C++, MATLAB and Bash
+**Languages:** Python, C/C++, MATLAB, R and Bash
 
-**Tools:** PyTorch, TensorFlow, Keras, MONAI, nnU-Net, CUDA, Docker, Slurm, Git, Linux, DICOM and NIfTI
+**Machine learning:** PyTorch, TensorFlow, Keras, MONAI, nnU-Net, scikit-learn and OpenCV
+
+**Medical imaging:** DICOM, NIfTI, ITK-SNAP and 3D Slicer
+
+**Data:** NumPy, SciPy, Pandas, Matplotlib, Seaborn and Plotly
+
+**Infrastructure:** Docker, Kubernetes, Slurm, CUDA, AWS, Google Cloud, Git, GitHub, GitLab and Linux
 
 ## Projects
 
@@ -46,29 +54,23 @@ I have a PhD in machine learning and computer vision, more than six years of exp
 | [**extended_learning**](https://github.com/muhamadusman/extended_learning) | Trains a chest x-ray classifier with the help of a larger related dataset | |
 | [**Differential_Equations**](https://github.com/muhamadusman/Differential_Equations) | Approximates the solution of coupled differential equations with a neural network | |
 
-## More publications
-
-- [Generalized super-resolution 4D Flow MRI](https://doi.org/10.1109/JBHI.2024.3429291), IEEE Journal of Biomedical and Health Informatics, 2024
-- [Federated training of segmentation models for radiation therapy treatment planning](https://doi.org/10.1016/S0167-8140%2824%2901903-0), Radiotherapy and Oncology, 2024
-- [Efficient brain age prediction from 3D MRI volumes using 2D projections](https://doi.org/10.3390/brainsci13091329), Brain Sciences, 2023
-
-The full list is on [Google Scholar](https://scholar.google.com/citations?user=Hk9g0dcAAAAJ).
-
-## Experience
-
-| Years | Role | Where |
-| --- | --- | --- |
-| 2025 to now | Postdoctoral Researcher | CUBRIC, Cardiff University, UK |
-| 2024 to 2025 | Postdoctoral Researcher | BioFINDER, Lund University, Sweden |
-| 2022 to 2024 | Postdoctoral Researcher | Linköping University and CMIV, Sweden |
-| 2021 | Research Fellow (during PhD) | Fondazione Bruno Kessler, Italy |
-| 2018 to 2022 | PhD Research Fellow | PAVIS, Istituto Italiano di Tecnologia, Italy |
-| 2016 to 2018 | Lecturer and Program Coordinator | Bahria University, Pakistan |
-
-**Teaching and supervision:** I have taught programming, parallel and distributed computing, and computer graphics, and co-supervised one PhD candidate and six MSc theses.
-
 ## Education
 
 - **PhD, Machine Learning and Computer Vision:** University of Genoa and Istituto Italiano di Tecnologia, Italy, 2018 to 2022
 - **MS, Software Engineering:** Bahria University, Pakistan, 2013 to 2015
 - **BS, Computer Science:** Bahria University, Pakistan, 2009 to 2013
+
+## Grants
+
+- **Kockska Foundations, 2024:** SEK 100,000 research funding
+
+## Thesis supervision
+
+I have co-supervised one PhD candidate and supervised six Master's theses:
+
+- ML for Automatic Annotation and Recognition of Demographic Characteristics in Facial Images
+- Comparative Analysis of Transformer and CNN Based Models for 2D Brain Tumor Segmentation
+- Automatic rejection analysis of CR images using deep learning
+- Evaluation of Cross-vendor Retinal Layer Optical Coherence Tomography Segmentation
+- Spatial feature importance in separating symptomatic and asymptomatic carotid atherosclerosis
+- Generalized super-resolution of 4D Flow MRI: extending capabilities using ensemble learning
