@@ -6,7 +6,7 @@
 
 [![Cardiff University](https://img.shields.io/badge/Cardiff%20University-D4374A?style=for-the-badge)](https://profiles.cardiff.ac.uk/staff/akbarm2) [![Contact me](https://img.shields.io/badge/Contact%20Me-2E7D32?style=for-the-badge)](mailto:akbarm2@cardiff.ac.uk) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Hk9g0dcAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhamadusman/) [![X](https://img.shields.io/badge/@MuhamadUsmanAkb-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MuhamadUsmanAkb)
 
-<img src="images/banner.png" width="100%" alt="Examples from my projects: two synthetic brain MRI images, a tumor segmentation, a chest x-ray and a map of learned features">
+<img src="images/banner.png" width="100%" alt="Examples from my projects: two synthetic brain MRI images, a brain tumor segmentation, organs marked on an abdominal CT, a chest x-ray, a feature map and a retinal mosaic">
 
 </div>
 
