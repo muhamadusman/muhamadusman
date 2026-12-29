@@ -8,8 +8,6 @@
 
 <img src="images/banner.png" width="100%" alt="Examples from my projects: a synthetic brain MRI, a brain tumor segmentation, organs marked on an abdominal CT, a chest x-ray, a feature map, a retinal mosaic and a histology image">
 
-<sub>Histology image cropped from <a href="https://doi.org/10.17632/gxgg933ny3.1">E-Staining DermaRepo</a> (Asaf et al., 2024), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-
 </div>
 
 I develop machine learning and deep learning methods for medical imaging, across 2D, 3D, 4D and multimodal data. My experience ranges from radiology and neuroimaging to digital pathology and ophthalmology. I work on detection, segmentation, classification, registration, super-resolution and synthetic data generation, and I take projects from the research idea to tested software.
