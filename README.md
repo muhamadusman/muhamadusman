@@ -2,13 +2,13 @@
 
 # Muhammad Usman Akbar
 
-**Medical imaging researcher at Cardiff University Brain Imaging Center**
+**Researcher at CUBRIC, the Cardiff University Brain Research Imaging Centre**
 
 [![Cardiff University](https://img.shields.io/badge/Cardiff%20University-D4374A?style=for-the-badge)](https://profiles.cardiff.ac.uk/staff/akbarm2) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Hk9g0dcAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhamadusman/) [![X](https://img.shields.io/badge/@MuhamadUsmanAkb-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MuhamadUsmanAkb)
 
 </div>
 
-I develop machine learning and deep learning methods for medical images. I have worked with brain MRI, chest x-rays, histology and fundus (retinal) images. Much of my work asks how synthetic images can support medical research when real patient data is scarce or private, and how to check that they are safe and useful. At Cardiff, I also work on processing and analysing diffusion MRI of the brain.
+I develop machine learning and deep learning methods for medical images. I have worked with brain MRI, chest x-rays, histology and fundus (retinal) images. Much of my work asks how synthetic images can support medical research when real patient data is scarce or private, and how to check that they are safe and useful. At CUBRIC, I also work on processing and analysing diffusion MRI of the brain.
 
 ## Expertise
 
