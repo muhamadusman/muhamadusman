@@ -56,7 +56,7 @@ I have a PhD in machine learning and computer vision, and more than six years of
 
 ## Grants
 
-- **Kockska Foundations, 2024:** SEK 100,000 research funding
+- **Kockska Foundations, 2024:** SEK 100,000 research funding (application no. 494_20240927_058)
 
 ## Thesis supervision
 
