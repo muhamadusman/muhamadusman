@@ -8,10 +8,12 @@
 
 </div>
 
-I develop deep learning methods for medical images, mainly brain MRI and chest x-rays. Much of my work asks how synthetic images can support medical research when real patient data is scarce or private, and how to check that they are safe and useful. At Cardiff, I also work on processing and analysing diffusion MRI of the brain.
+I develop machine learning and deep learning methods for medical images. I have worked with brain MRI, chest x-rays, histology and fundus (retinal) images. Much of my work asks how synthetic images can support medical research when real patient data is scarce or private, and how to check that they are safe and useful. At Cardiff, I also work on processing and analysing diffusion MRI of the brain.
 
 ## Expertise
 
+- **Machine learning and deep learning:** designing, training and evaluating models for medical image analysis
+- **Medical imaging:** brain MRI, chest x-rays, histology and fundus images
 - **Synthetic medical images:** training GANs and diffusion models to create brain MRI, and testing whether the images can train other models
 - **Privacy of generative models:** measuring whether a model has memorized and copied its training images
 - **Segmentation:** outlining brain tumors in MRI with U-Net and Swin transformer models, including output for radiotherapy planning
