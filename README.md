@@ -33,8 +33,6 @@ I have a PhD in machine learning and computer vision, and more than six years of
 - **Cloud computing:** AWS, Google Cloud and Kubernetes
 - **Data analysis:** feature engineering, statistical analysis and visualization
 
-**Languages:** Python, C/C++, MATLAB, R and Bash
-
 **Machine learning:** PyTorch, TensorFlow, Keras, MONAI, nnU-Net, scikit-learn and OpenCV
 
 **Medical imaging:** FSL, FreeSurfer, ITK-SNAP, 3D Slicer, DICOM and NIfTI
