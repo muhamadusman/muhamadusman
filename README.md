@@ -54,12 +54,6 @@ I have a PhD in machine learning and computer vision, and more than six years of
 | [**extended_learning**](https://github.com/muhamadusman/extended_learning) | Trains a chest x-ray classifier with the help of a larger related dataset | |
 | [**Differential_Equations**](https://github.com/muhamadusman/Differential_Equations) | Approximates the solution of coupled differential equations with a neural network | |
 
-## Education
-
-- **PhD, Machine Learning and Computer Vision:** University of Genoa and Istituto Italiano di Tecnologia, Italy, 2018 to 2022
-- **MS, Software Engineering:** Bahria University, Pakistan, 2013 to 2015
-- **BS, Computer Science:** Bahria University, Pakistan, 2009 to 2013
-
 ## Grants
 
 - **Kockska Foundations, 2024:** SEK 100,000 research funding
