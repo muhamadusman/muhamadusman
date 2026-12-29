@@ -6,11 +6,13 @@
 
 [![Cardiff University](https://img.shields.io/badge/Cardiff%20University-D4374A?style=for-the-badge)](https://profiles.cardiff.ac.uk/staff/akbarm2) [![Contact me](https://img.shields.io/badge/Contact%20Me-2E7D32?style=for-the-badge)](mailto:akbarm2@cardiff.ac.uk) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Hk9g0dcAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhamadusman/) [![X](https://img.shields.io/badge/@MuhamadUsmanAkb-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MuhamadUsmanAkb)
 
-<img src="images/banner.png" width="100%" alt="Examples from my projects: two synthetic brain MRI images, a brain tumor segmentation, organs marked on an abdominal CT, a chest x-ray, a feature map and a retinal mosaic">
+<img src="images/banner.png" width="100%" alt="Examples from my projects: a synthetic brain MRI, a brain tumor segmentation, organs marked on an abdominal CT, a chest x-ray, a feature map, a retinal mosaic and a histology image">
+
+<sub>Histology image cropped from <a href="https://doi.org/10.17632/gxgg933ny3.1">E-Staining DermaRepo</a> (Asaf et al., 2024), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
 
 </div>
 
-I develop machine learning and deep learning methods for medical imaging, across 2D, 3D, 4D and multimodal data. My experience ranges from radiology and neuroimaging to digital pathology and ophthalmology. I work on detection, segmentation, classification, super-resolution and synthetic data generation, and I take projects from the research idea to tested software.
+I develop machine learning and deep learning methods for medical imaging, across 2D, 3D, 4D and multimodal data. My experience ranges from radiology and neuroimaging to digital pathology and ophthalmology. I work on detection, segmentation, classification, registration, super-resolution and synthetic data generation, and I take projects from the research idea to tested software.
 
 I have a PhD in machine learning and computer vision, and more than six years of experience in medical imaging.
 
@@ -24,6 +26,7 @@ I have a PhD in machine learning and computer vision, and more than six years of
 **Research**
 
 - **Detection, segmentation and classification:** finding, outlining and classifying disease and other structures in medical images
+- **Image registration:** aligning images from different scans, modalities or stains so they can be compared and combined
 - **Super-resolution:** recovering finer detail from low-resolution images
 - **Synthetic data generation:** creating medical images with GANs and diffusion models, and checking their usefulness and privacy
 - **Multimodal learning:** combining different types of images with each other and with clinical data
