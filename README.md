@@ -8,7 +8,18 @@
 
 </div>
 
-I work on deep learning for medical images, mainly brain MRI and chest x-rays. My projects cover synthetic medical images, tumor segmentation and predicting patient outcomes.
+I develop deep learning methods for medical images, mainly brain MRI and chest x-rays. Much of my work asks how synthetic images can support medical research when real patient data is scarce or private, and how to check that they are safe and useful. At Cardiff, I also work on processing and analysing diffusion MRI of the brain.
+
+## Expertise
+
+- **Synthetic medical images:** training GANs and diffusion models to create brain MRI, and testing whether the images can train other models
+- **Privacy of generative models:** measuring whether a model has memorized and copied its training images
+- **Segmentation:** outlining brain tumors in MRI with U-Net and Swin transformer models, including output for radiotherapy planning
+- **Diagnosis and outcome prediction:** combining chest x-rays with clinical data, and learning from small datasets
+- **Diffusion MRI:** building modular pipelines for preprocessing, microstructure modelling and tractography
+- **Reproducible research software:** turning research code into documented tools that others can run
+
+**Tools:** Python, PyTorch, TensorFlow, Keras, MONAI, Docker, DICOM and NIfTI
 
 ## Projects
 
