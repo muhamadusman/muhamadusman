@@ -4,7 +4,7 @@
 
 **Researcher at CUBRIC, the Cardiff University Brain Research Imaging Centre**
 
-[![Cardiff University](https://img.shields.io/badge/Cardiff%20University-D4374A?style=for-the-badge)](https://profiles.cardiff.ac.uk/staff/akbarm2) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Hk9g0dcAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhamadusman/) [![X](https://img.shields.io/badge/@MuhamadUsmanAkb-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MuhamadUsmanAkb)
+[![Cardiff University](https://img.shields.io/badge/Cardiff%20University-D4374A?style=for-the-badge)](https://profiles.cardiff.ac.uk/staff/akbarm2) [![Work email](https://img.shields.io/badge/Work%20Email-2E7D32?style=for-the-badge)](mailto:akbarm2@cardiff.ac.uk) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Hk9g0dcAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhamadusman/) [![X](https://img.shields.io/badge/@MuhamadUsmanAkb-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MuhamadUsmanAkb)
 
 </div>
 
